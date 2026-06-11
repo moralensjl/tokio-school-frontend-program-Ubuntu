@@ -1,0 +1,61 @@
+
+div {
+    display: inline-block;
+    width: 32%;
+    border: 1px solid blue;
+}
+
+
+/* @media screen {
+    div {
+        color: green;
+    }
+} */
+
+
+/* @media not (screen) {
+    div {
+        color: green;
+    }
+} */
+
+
+/* @media screen and (min-width: 600px){
+    div {
+        color: green;
+    }
+} */
+
+
+/* @media screen and (min-width: 300px) and (max-width: 600px)
+and (min-device-width: 200px){
+    div {
+        color: green;
+    }
+} */
+
+/* 
+@media screen and (max-width: 450px){
+    div {
+        color: green;
+        width: 100%;
+        display: block;
+        border: 1px solid blue;
+    }
+} */
+
+/* 
+ @media screen and (min-aspect-ratio: 4/3){
+    div {
+        color: green;
+    }
+
+ } */
+
+
+  @media screen and (resolution: portrait){
+    div {
+        color: green;
+    }
+
+}

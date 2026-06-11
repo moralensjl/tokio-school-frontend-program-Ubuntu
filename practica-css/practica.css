@@ -1,0 +1,69 @@
+
+h1:hover {
+    color: darkgoldenrod;
+    text-transform: capitalize;
+}
+.titulo-python {
+    text-align: center;
+    color: darkblue;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 35px;
+}
+
+
+.about-python {
+    color: darkorchid;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+   
+}
+
+.about-python:hover {
+    color: darkcyan;
+}
+
+
+.python-content {
+    color: darkgray;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 25px;
+}
+
+.python-content:hover {
+    text-transform:lowercase;
+    color: darkmagenta;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h3 {
+    color: darkslateblue;
+    text-align: center;
+    font-size: 22px;
+}
+
+
+.titulo-guido:hover {
+    color: darkorange;
+    font-family: monospace;
+}
+
+.content-guido:hover {
+    color: darkgoldenrod;
+}
+
+
+.python-content, .content-guido {
+    color: darkgray;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 25px;
+}
+
+.content-guido2 {
+    color: rgb(14, 46, 14);
+    font-size: 25px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.content-guido2:hover {
+    color: darkslategrey;
+}

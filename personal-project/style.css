@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.list-menu {
+    display: flex;
+    list-style: none;
+    background-color: rgb(20, 192, 192);
+    gap: 5.5em;
+    padding: 3.5rem;
+    justify-content: center;
+}
+
+/* Selector descendiente */
+.list-menu a {
+    color: rgb(180, 142, 70);
+    /* color: rgb(185, 139, 21); */
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+.list-menu a:hover {
+    color: darkslategrey;
+}
+
+/* Diseno responsivo */
+@media screen and (max-width: 720px){
+  
+.list-menu {
+    display: flex;
+    list-style: none;
+    background-color: rgb(9, 53, 53);
+    gap: 2em;
+    padding: 2rem;
+    justify-content: center;
+}
+
+/* Selector descendiente */
+.list-menu a {
+    color: rgb(180, 142, 70);
+    /* color: rgb(185, 139, 21); */
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: 0.3s;
+    font-size: 0.9rem;
+}
+
+.list-menu a:hover {
+    color: darkslategrey;
+}
+}

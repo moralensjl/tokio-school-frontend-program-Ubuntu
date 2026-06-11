@@ -1,0 +1,64 @@
+
+.rejilla {
+    display: grid;
+    /* row-gap: 20px; */
+    /* si queremos poner columnas y filas a la vez */
+    gap: 50px 15px;
+
+}
+
+
+.item1 {
+    background-color: blue;
+    grid-row-start: 1;
+    grid-column-start: 1;
+    grid-column-end: 4;
+}
+
+
+.item2 {
+    background-color: green;
+    grid-row-start: 2;
+    grid-column-start: 1;
+    /* El ultimo no esta incluido */
+    grid-column-end: 3;  
+}
+
+.item3 {
+    background-color: purple;
+    grid-row-start: 2;
+    grid-column-start: 3;
+    grid-column-end: 5;
+}
+
+
+.rej-template {
+    display: grid;
+    grid-template-areas: 'arriba arriba arriba'
+                            'izquierda derecha derecha'
+                            'abajo abajo abajo';
+}
+
+
+.arriba {
+    grid-area: arriba;
+    background-color: blue;
+}
+
+
+.izquierda {
+    grid-area: izquierda;
+    background-color: purple;
+}
+
+
+.derecha {
+    grid-area: derecha;
+    background-color: green;
+}
+
+
+.abajo {
+    grid-area: abajo;
+    background-color: orange;
+}

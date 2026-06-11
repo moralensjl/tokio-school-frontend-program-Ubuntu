@@ -1,0 +1,8 @@
+
+p:first-of-type {
+    color: darkred;
+}
+
+article:first-of-type {
+    color: rgb(151, 56, 151);
+}

@@ -1,0 +1,38 @@
+/* pseudo clases */
+p:target {
+    border: 2px solid blue;
+}
+
+/* sin hijos */
+div:empty {
+    border: 15px solid green;
+}
+
+/* :is {
+    
+} */
+
+input:disabled {
+    background-color: gray;
+}
+
+input:required {
+    border: 1px solid darkmagenta;
+}
+
+input:in-range[type=number] {
+    border: 1px solid blue;
+}
+
+input:out-of-range[type=number] {
+     border: 1px solid red;
+}
+
+
+input:valid[type=email] {
+    border: 1px solid purple;
+}
+
+input:invalid[type=email] {
+    border: 1px solid darkred;
+}

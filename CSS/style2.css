@@ -1,0 +1,42 @@
+ /* Selectores simples */
+ /* el !importan tiene mayor importancia que los demas */
+p {
+        color: blueviolet !important;
+
+    }
+/* es una pseudo clase: esta relacionado con el estado */
+    p:hover {
+        color: grey;
+    }
+
+    a:visited {
+        color: brown;
+    }
+
+    /* ::pseudo-elemento */
+    p::first-letter {
+        font-size: 36px;
+    }
+
+    /* Selectores compuestos */
+    p:last-child {
+        text-decoration: underline;
+    }
+
+    /* unir clases */
+    /* con el span se aplica el estilo a los nodos descendientes */
+    button.boton-form.boton-enviar span {
+        background-color: blueviolet;
+    }
+
+
+/* Especificidad */
+#primer-parrafo {
+    color: orange;
+}
+
+/* */
+div .importante{
+    color: darkcyan;
+}
+

@@ -1,0 +1,11 @@
+.container {
+    display: flex;
+    background-color: dodgerblue;
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column; */
+    
+}
+
+.container div {
+    background-color: blueviolet;
+}

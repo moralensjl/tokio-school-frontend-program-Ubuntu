@@ -1,0 +1,14 @@
+
+.logo {
+    max-width: 160px;
+    border-radius: 6px;
+}
+
+footer.main-footer {
+    background-color: black;
+    color: whitesmoke;
+}
+
+.navbar-nav .nav-link.active {
+    text-decoration: underline;
+}

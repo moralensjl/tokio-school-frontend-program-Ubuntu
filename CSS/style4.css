@@ -1,0 +1,41 @@
+/* selectores descendientes
+es cuando pongo espacio entre uno y otro ej: article p
+primero se pone la etiqueta div (o cualquier etiqueta) y luego la clase*/
+div #importante {
+    color:darkcyan;
+} 
+
+
+:root {
+    color: darkorchid;
+}
+
+
+/* combinacion de hijos */
+
+/* div > #importante {
+    color: darkcyan;
+}
+ */
+
+ /* hermano adyacente */
+ /* ul + p {
+    text-decoration: underline;
+ } */
+
+ /* combinacion hermano general 
+ le pone el estilo a los dos parrafos*/
+ ul ~ p {
+      text-decoration: underline;
+ }
+
+
+::selection {
+    background-color: darkmagenta;
+}
+
+
+/* pseudo clases
+representacion de una etiqueta
+
+:root -> el elemento raiz del documento*/

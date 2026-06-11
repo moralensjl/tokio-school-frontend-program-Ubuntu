@@ -1,0 +1,39 @@
+
+p {
+    color: blueviolet;
+    font-size: 36px;
+}
+
+/* esta pseudo clase al pasar el mouse por encima se pone de color orange.
+ademas de que toma las mismas propiedades de la etiqueta parrafo  */
+
+/* #primer-parrafo:hover{
+    color: orange; 
+} */
+
+#primer-parrafo {
+    color: orange;
+}
+
+
+/* pseudo clase que esta relacionado con el estado */
+p:hover {
+    color: grey;
+}
+
+
+a:visited {
+    color: palevioletred;
+}
+
+/* pseudo elemento */
+p::first-letter {
+    font-size: 40;
+    color: darkmagenta;
+    font-family: fantasy;
+}
+
+/* pseudo clase */
+p:last-child {
+    text-decoration: underline;
+}

@@ -1,0 +1,23 @@
+/* selector de etiquetas */
+p {
+    font-size: 26px;
+}
+
+/* selector de id */
+#primero {
+    text-decoration: underline;
+}
+
+.destaque {
+    color: rebeccapurple;
+}
+
+.con-relleno {
+    padding: 15px;
+    background-color: grey;
+}
+
+/* corchetes y atributos */
+[type=password] {
+    background-color: beige;
+}

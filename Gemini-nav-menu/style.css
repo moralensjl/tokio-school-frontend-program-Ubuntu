@@ -1,0 +1,31 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* 1. Quitamos los estilos por defecto de la lista (puntos y margen) */
+.list-menu {
+    display: flex;          /* Activamos Flexbox */
+    list-style: none;       /* Quitamos los puntitos de la lista */
+    background-color: #333; /* Color de fondo oscuro */
+    padding: 1rem;
+    margin: 0;
+    justify-content: center; /* Centra los elementos horizontalmente */
+    gap: 20px;              /* Crea espacio entre los botones sin usar margin */
+}
+
+/* 2. Estilizamos los enlaces para que no parezcan links antiguos */
+.list-menu a {
+    color: white;           /* Texto blanco */
+    text-decoration: none;  /* Quitamos el subrayado */
+    font-family: sans-serif;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: 0.3s;       /* Para que el cambio de color sea suave */
+}
+
+/* 3. Efecto "Hover" (cuando pasas el mouse por encima) */
+.list-menu a:hover {
+    color: #ffcc00;         /* Cambia a color amarillo/dorado */
+}

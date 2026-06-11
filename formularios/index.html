@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body>
+    
+    <form action="https://httpbin.org/post" method="post" name="miformulario"
+        enctype="multipart/form-data"
+    >
+        <!-- Campos a enviar al servidor -->
+         <input type="hidden" name="identificador" >
+         <input name="campo1" type="text" disabled value="1111">
+         <!-- <input name="campo2" type="password"> -->
+         <input type="email" name="emilio" required placeholder="james.rodrigues@gmail.com">
+         <input type="search" name="busqueda" placeholder="buscar">
+         <input name="fichero" type="file">
+         <input type="checkbox" checked name="tyc" value="Aceptado">Acepta los terminos y condiciones
+         <input type="radio" name="usuario" value="0"> Usuario 0
+         <input type="radio" name="usuario" value="1"> Usuario 1
+        <button type="submit">Enviar</button>
+         <button type="button">Enviar 2</button>
+        <input type="submit" value="ENVIAR 2" name="miboton">
+    </form>
+
+    <!-- color
+        tel
+        number
+        search
+        time
+        url
+        email
+      -->
+</body>
+</html>

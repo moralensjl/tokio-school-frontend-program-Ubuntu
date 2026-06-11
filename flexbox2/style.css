@@ -1,0 +1,69 @@
+.container {
+    display: flex;
+    /* flex-direction: row-reverse; */
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.item1 {
+    background-color: cornflowerblue;
+    height: 80px;
+    width: 80px;
+}
+
+.item2 {
+    background-color: coral;
+    height: 80px;
+    width: 80px;
+}
+
+.item3 {
+    background-color: bisque;
+    height: 80px;
+    width: 80px;
+}
+
+.item4 {
+    background-color: lightgreen;
+    height: 80px;
+    width: 80px;
+}
+
+.item5 {
+    background-color: lightpink;
+    height: 80px;
+    width: 80px;
+}
+
+.item6 {
+    background-color: lightcoral;
+    height: 80px;
+    width: 80px;
+}
+
+.item7 {
+    background-color: lightslategray;
+    height: 80px;
+    width: 80px;
+}
+
+.item8 {
+    background-color: lightsalmon;
+    height: 80px;
+    width: 80px;
+}
+
+.item9 {
+    background-color: lightcyan;
+    height: 80px;
+    width: 80px;
+}
+
+.item10 {
+    background-color: lightseagreen;
+    height: 80px;
+    width: 80px;
+}
